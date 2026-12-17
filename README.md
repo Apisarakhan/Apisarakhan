@@ -20,6 +20,7 @@ Aspiring **Software Developer Intern** passionate about building practical **Ful
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**Faculty Academic Website (`webaj`)**](https://github.com/Apisarakhan/webaj) | Responsive academic CV & publication website built for the CS Program Chair at KU Sriracha with search, filtering, and Citation copy | `React 19` `Tailwind CSS` `Framer Motion` |
 | [**StarBugs Kitchen & Cafe**](https://github.com/Apisarakhan/starbugs) | Full-stack coffee & food ordering web app with JWT auth, Multer uploads, and PostgreSQL cart/order APIs | `Node.js` `Express` `PostgreSQL` `HTML/JS` |
 | [**UniLife Survivor**](https://github.com/Apisarakhan/unilife-survivor-android) | Native Android university life-simulation game with custom Bonsai Canvas, MVVM, and Firebase Cloud sync | `Kotlin` `Jetpack Compose` `MVVM` `Firebase` |
 | [**SanukHub & NeuroDrift**](https://github.com/Apisarakhan/sanukhub-python) | Desktop Python mini-game hub (`SanukHub`) and neuroevolution racing simulation (`NeuroDrift`) | `Python` `Tkinter` `OOP` `JSON` |
