@@ -10,6 +10,7 @@ Looking for a Software Developer Intern role (Web, Android, or AI).
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
+| [tree-bark-classification-cnn](https://github.com/Apisarakhan/tree-bark-classification-cnn) | 15-species tree bark image classification comparing EfficientNetV2-S (88.55%), ResNet-50, and ConvNeXt-Tiny | Python, TensorFlow, Keras |
 | [webaj](https://github.com/Apisarakhan/webaj) | Academic profile & publication website built for the CS program chair at KU Sriracha | React, Tailwind CSS, Framer Motion |
 | [starbugs](https://github.com/Apisarakhan/starbugs) | Coffee & food ordering web app with JWT auth, image upload, and PostgreSQL | Node.js, Express, PostgreSQL, JS |
 | [unilife-survivor-android](https://github.com/Apisarakhan/unilife-survivor-android) | Android university life-simulation game with custom canvas and cloud sync | Kotlin, Jetpack Compose, Firebase |
