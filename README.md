@@ -1,39 +1,29 @@
-# Hi there, I'm Apisara Khantaram 👋
+# Apisara Khantaram
 
-**B.S. Computer Science Student** @ Kasetsart University, Sriracha Campus (`GPAX 3.79` · 4× 5A Academic Excellence Scholar)  
-Aspiring **Software Developer Intern** passionate about building practical **Full-Stack Web, Android, and AI** applications.
+Computer Science student at Kasetsart University, Sriracha Campus (GPAX 3.79).  
+Looking for a Software Developer Intern role (Web, Android, or AI).
 
-[![Activity E-Book](https://img.shields.io/badge/Activity_%26_Experience_E--Book-Open_Flipbook-2563EB?style=for-the-badge)](https://heyzine.com/flip-book/155de96f8a.html)
-[![Email](https://img.shields.io/badge/Email-apisara.khant%40gmail.com-0F172A?style=for-the-badge)](mailto:apisara.khant@gmail.com)
+- Activity & Experience E-Book: [heyzine.com/flip-book/155de96f8a](https://heyzine.com/flip-book/155de96f8a.html)
+- Email: apisara.khant@gmail.com
 
----
+## Projects
 
-## 🏆 Highlights
-- **NSC 2025 Funded (NSTDA & NRCT):** Built `SnakeBio_AI`, a LINE Messaging API chatbot backed by **FastAPI**, **YOLO** snake classification, and **MongoDB**.
-- **5th Place — Practical AI × MI Bootcamp (AMEICC & SAKURA):** Evaluated heat-resistant EV battery polymer candidates using Molecular Dynamics (MD) simulation data.
-- **Teaching Assistant (TA) & NLP Evaluation:** Mentored junior students in C programming & Microsoft Office labs, labeled Thai social comments & benchmarked **E5 vs. AI for Thai** on [Google Colab](https://colab.research.google.com/drive/1otvMVoQ7dZRt8-Pcpezy1jPEPYsWejwI?usp=sharing), and authored technical manuals (**YangBot** Web & LINE App).
-- **11 University Tech Certificates:** AWS Cloud, Docker on Cloud, React Front-end, AI for Thai, LINK Certified Network Cabling (LCCE), and Generative AI Ethics.
-
----
-
-## 🚀 Featured Repositories
-
-| Project | Description | Tech Stack |
+| Repository | Summary | Stack |
 | :--- | :--- | :--- |
-| [**Faculty Academic Website (`webaj`)**](https://github.com/Apisarakhan/webaj) | Responsive academic CV & publication website built for the CS Program Chair at KU Sriracha with search, filtering, and Citation copy | `React 19` `Tailwind CSS` `Framer Motion` |
-| [**StarBugs Kitchen & Cafe**](https://github.com/Apisarakhan/starbugs) | Full-stack coffee & food ordering web app with JWT auth, Multer uploads, and PostgreSQL cart/order APIs | `Node.js` `Express` `PostgreSQL` `HTML/JS` |
-| [**UniLife Survivor**](https://github.com/Apisarakhan/unilife-survivor-android) | Native Android university life-simulation game with custom Bonsai Canvas, MVVM, and Firebase Cloud sync | `Kotlin` `Jetpack Compose` `MVVM` `Firebase` |
-| [**SanukHub & NeuroDrift**](https://github.com/Apisarakhan/sanukhub-python) | Desktop Python mini-game hub (`SanukHub`) and neuroevolution racing simulation (`NeuroDrift`) | `Python` `Tkinter` `OOP` `JSON` |
-| [**Library System (C++)**](https://github.com/Apisarakhan/library-system-cpp) | Object-oriented C++ library management system with persistent file storage and search/borrow workflows | `C++` `OOP` `File I/O` |
+| [webaj](https://github.com/Apisarakhan/webaj) | Academic profile & publication website built for the CS program chair at KU Sriracha | React, Tailwind CSS, Framer Motion |
+| [starbugs](https://github.com/Apisarakhan/starbugs) | Coffee & food ordering web app with JWT auth, image upload, and PostgreSQL | Node.js, Express, PostgreSQL, JS |
+| [unilife-survivor-android](https://github.com/Apisarakhan/unilife-survivor-android) | Android university life-simulation game with custom canvas and cloud sync | Kotlin, Jetpack Compose, Firebase |
+| [sanukhub-python](https://github.com/Apisarakhan/sanukhub-python) | Desktop mini-game hub and neuroevolution racing project | Python, Tkinter |
+| [library-system-cpp](https://github.com/Apisarakhan/library-system-cpp) | Console-based library management system with file storage | C++ |
 
----
+## Experience & Activities
 
-## 🛠️ Tech Stack
-- **Languages:** Python · Kotlin · C/C++ · JavaScript · HTML/CSS · SQL
-- **Web & Mobile:** Node.js · Express · FastAPI · React · Jetpack Compose · LINE Messaging API
-- **AI & Data:** TensorFlow/Keras · YOLO · Scikit-learn · AI for Thai
-- **Database & Cloud:** PostgreSQL · MongoDB · Firebase · Docker · AWS Cloud (Basic)
+- **NSC 2025 (NSTDA Funded):** Developed `SnakeBio_AI`, a LINE chatbot using FastAPI, YOLO, and MongoDB for snake species classification.
+- **Practical AI × MI Bootcamp (5th Place):** Analyzed Molecular Dynamics simulation results to screen heat-resistant polymers for EV batteries.
+- **Teaching Assistant (KU Sriracha):** Assisted in C programming and Microsoft Office labs, labeled Thai social comments & compared E5 vs. AI for Thai on [Google Colab](https://colab.research.google.com/drive/1otvMVoQ7dZRt8-Pcpezy1jPEPYsWejwI?usp=sharing), and wrote user manuals for YangBot.
 
----
+## Tools & Technologies
 
-📫 **Contact:** `apisara.khant@gmail.com` · `090-239-5015` · [Read my Activity & Experience E-Book ↗](https://heyzine.com/flip-book/155de96f8a.html)
+- **Languages:** Python, Kotlin, C/C++, JavaScript, HTML/CSS, SQL
+- **Frameworks:** React, Node.js, Express, FastAPI, Jetpack Compose, TensorFlow/Keras, YOLO
+- **Database & Infra:** PostgreSQL, MongoDB, Firebase, Docker, AWS (Basic)
