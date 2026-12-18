@@ -1,7 +1,6 @@
 # Apisara Khantaram
 
-Computer Science student at Kasetsart University, Sriracha Campus (GPAX 3.79).  
-Looking for a Software Developer Intern role (Web, Android, or AI).
+Computer Science student at Kasetsart University, Sriracha Campus (GPAX 3.79).
 
 - Activity & Experience E-Book: [heyzine.com/flip-book/155de96f8a](https://heyzine.com/flip-book/155de96f8a.html)
 - Email: apisara.khant@gmail.com
@@ -14,8 +13,9 @@ Looking for a Software Developer Intern role (Web, Android, or AI).
 | [thai-sentiment-evaluation](https://github.com/Apisarakhan/thai-sentiment-evaluation) | Thai social comment sentiment benchmark comparing MultiSent-E5-Pro and AI for Thai on 381 labeled samples | Python, Transformers, AI for Thai |
 | [webaj](https://github.com/Apisarakhan/webaj) | Academic profile & publication website built for the CS program chair at KU Sriracha | React, Tailwind CSS, Framer Motion |
 | [starbugs](https://github.com/Apisarakhan/starbugs) | Coffee & food ordering web app with JWT auth, image upload, and PostgreSQL | Node.js, Express, PostgreSQL, JS |
+| [fixtogether](https://github.com/Apisarakhan/fixtogether) | 3-role road-damage reporting and maintenance tracking web app with full CRUD API and workflow states | Python, FastAPI, SQLite, Tailwind CSS |
 | [unilife-survivor-android](https://github.com/Apisarakhan/unilife-survivor-android) | Android university life-simulation game with custom canvas and cloud sync | Kotlin, Jetpack Compose, Firebase |
-| [sanukhub-python](https://github.com/Apisarakhan/sanukhub-python) | Desktop mini-game hub and neuroevolution racing project | Python, Tkinter |
+| [sanukhub-python](https://github.com/Apisarakhan/sanukhub-python) | Desktop mini-game hub and neuroevolution car simulation | Python, Tkinter |
 | [library-system-cpp](https://github.com/Apisarakhan/library-system-cpp) | Console-based library management system with file storage | C++ |
 
 ## Experience & Activities
@@ -28,4 +28,4 @@ Looking for a Software Developer Intern role (Web, Android, or AI).
 
 - **Languages:** Python, Kotlin, C/C++, JavaScript, HTML/CSS, SQL
 - **Frameworks:** React, Node.js, Express, FastAPI, Jetpack Compose, TensorFlow/Keras, YOLO
-- **Database & Infra:** PostgreSQL, MongoDB, Firebase, Docker, AWS (Basic)
+- **Database & Infra:** PostgreSQL, MongoDB, Firebase, SQLite, Docker, AWS (Basic)
