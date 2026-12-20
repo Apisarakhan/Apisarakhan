@@ -2,7 +2,7 @@
 
 Computer Science student at Kasetsart University, Sriracha Campus (GPAX 3.79).
 
-- Activity & Experience E-Book: [heyzine.com/flip-book/155de96f8a](https://heyzine.com/flip-book/155de96f8a.html)
+- Activity & Experience E-Book: [heyzine.com/flip-book/ed11026f29](https://heyzine.com/flip-book/ed11026f29.html)
 - Email: apisara.khant@gmail.com
 
 ## Projects
